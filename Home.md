@@ -1,5 +1,3 @@
-# DiGi.Communication Wiki
-
 Shared networking and IPC communication protocols. It facilitates real-time data exchange between plugins, services, and GPU-accelerated computing nodes running ComputeSharp.
 
 * **Target Frameworks:** `net10.0`, `netstandard2.0`

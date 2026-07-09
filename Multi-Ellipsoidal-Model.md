@@ -31,30 +31,149 @@ The algorithm's execution should result in the following structures:
 * A compilation of the ray arrival directions $(\theta_{kl},\varphi_{kl})_n$ along with their assigned corrected power $p_{nkl}$.
 * $P_0$ - total power reaching the receiving antenna, after applying the directional characteristics (the final result of the comparative analysis).
 
-## 4. Proposed C# Data Structures (Architecture)
+## 4. Existing C# Data Structures (Architecture)
 
-*Note to the code-generating model: Use the* `System.Numerics.Complex` *type for operations on reflection coefficients and* `System.Numerics.Vector3` *to represent vectors in space.*
+The library is implemented in the `DiGi.Communication` assembly. Reflection coefficients use `System.Numerics.Complex`; spatial vectors use `DiGi.Geometry.Spatial.Classes.Point3D` / `Vector3D` (not `System.Numerics.Vector3`).
+
+**Enums & delegates:**
 
 ```csharp
-public enum Polarization { Vertical, Horizontal }
-
-public struct MaterialProperties {
-    public double EpsilonWk; // Relative permittivity
-    public double SigmaK;    // Conductivity
+namespace DiGi.Communication.Enums
+{
+    public enum Polarization { Vertical, Horizontal }
 }
 
-public struct MeshCell {
-    public Vector3 Center;
-    public Vector3 Normal;
-    public MaterialProperties Material;
-}
-
-public struct Ray {
-    public double ThetaRx;
-    public double PhiRx;
-    public double Power;
+namespace DiGi.Communication
+{
+    // Normalized antenna radiation characteristic g(theta, phi). Integral of |g|^2 over the full solid angle equals 1.
+    public delegate double AntennaCharacteristic(double theta, double phi);
 }
 ```
+
+**Interfaces (Section 2 input contracts):**
+
+```csharp
+namespace DiGi.Communication.Interfaces
+{
+    public interface IAntenna : ICommunicationGuidObject
+    {
+        HashSet<Function>? Functions { get; }
+        Point3D? Location { get; }
+    }
+
+    public interface IScatteringObject : ICommunicationGuidObject
+    {
+        Mesh3D? Mesh3D { get; }
+        string? Reference { get; }
+        double ScatteringCoefficient { get; }
+    }
+
+    public interface IScatteringProfile : ICommunicationGuidObject
+    {
+        IEnumerable<Scattering>? Scatterings { get; }
+        bool Visible { get; }
+        Point3D? Location_1 { get; }
+        Point3D? Location_2 { get; }
+    }
+
+    public interface ISimpleMultipathPowerDelayProfile : IMultipathPowerDelayProfile
+    {
+        HashSet<double>? Delays { get; }
+        double GetPower(double delay);
+    }
+}
+```
+
+**Input data classes:**
+
+```csharp
+namespace DiGi.Communication.Classes
+{
+    // epsilon_wk (RelativePermittivity) and sigma_k (Conductivity) of a scattering object
+    public class MaterialProperties : SerializableObject, ICommunicationSerializableObject
+    {
+        public double RelativePermittivity { get; }
+        public double Conductivity { get; }
+    }
+
+    // Triangular cell of the scattering-object mesh, in the model coordinate system (Tx at origin, Tx-Rx = OX, ground = XOY)
+    public class MeshCell : SerializableObject, ICommunicationSerializableObject
+    {
+        public Point3D? Center { get; }
+        public Vector3D? Normal { get; }
+        public MaterialProperties? MaterialProperties { get; }
+    }
+
+    // Single (tau_n, p'_n) point of a normalized Power Delay Profile
+    public class PowerDelayProfilePoint : SerializableObject, ICommunicationSerializableObject
+    {
+        public double Delay { get; }
+        public double FractionalPower { get; }
+    }
+
+    public class Antenna : GuidObject, IAntenna
+    {
+        public HashSet<Function>? Functions { get; }
+        public Point3D? Location { get; }
+    }
+}
+```
+
+**Output data classes (Section 3 / Stage I-III results):**
+
+```csharp
+namespace DiGi.Communication.Classes
+{
+    // Contribution of a single mesh cell (l of subset k) to an ellipsoid component
+    public class RayContribution : SerializableObject, ICommunicationSerializableObject
+    {
+        public double IncidenceAngle { get; }                   // gamma_kl [rad]
+        public double ThetaTransmitter { get; }                  // theta_Tkl [rad]
+        public double PhiTransmitter { get; }                    // phi_Tkl [rad]
+        public double ThetaReceiver { get; }                     // theta_kl [rad]
+        public double PhiReceiver { get; }                       // phi_kl [rad]
+        public double TransmittingGain { get; }                  // g_T0kl [-]
+        public double ReceivingGain { get; }                     // g_0kl [-]
+        public Complex ReflectionCoefficient { get; }            // Gamma_kl [-]
+        public Complex WeightedReflectionCoefficient { get; }    // Gamma'_kl = g_T0kl * g_0kl * Gamma_kl [-]
+    }
+
+    // Power component P_n of a single propagation ellipsoid related to delay tau_n
+    public class EllipsoidComponent : SerializableObject, ICommunicationSerializableObject
+    {
+        public double Delay { get; }                                  // tau_n [s]
+        public double SemiMajorAxis { get; }                          // a_n [m]
+        public double SemiMinorAxis { get; }                          // b_n = c_n [m]
+        public List<RayContribution>? RayContributions { get; }
+        public Complex ReflectionCoefficientSum { get; }              // Gamma_n [-]
+        public double Power { get; }                                  // P_n = |Gamma_n|^2 [-]
+        public double ReferencePower { get; }                         // P'_n [-]
+        public double PowerEquivalenceCoefficient { get; }            // w_Pn = P_n / P'_n [-]
+        public double FractionalPower { get; }                        // p_n = P_n / P [-]
+        public double MeasuredFractionalPower { get; }                // p'_n from the measured PDP [-]
+        public double MappingErrorCorrectionCoefficient { get; }      // w_0n = p'_n / p_n [-]
+    }
+
+    // Ray arriving at the receiving antenna: direction (theta_kl, phi_kl) with assigned corrected power p_nkl
+    public class ArrivalRay : SerializableObject, ICommunicationSerializableObject
+    {
+        public double Theta { get; }
+        public double Phi { get; }
+        public double Power { get; }
+    }
+
+    // Result of the comparative multi-ellipsoidal propagation analysis
+    public class PropagationResult : SerializableObject, ICommunicationSerializableObject
+    {
+        public double TotalPower { get; }                          // P [-]
+        public List<EllipsoidComponent>? EllipsoidComponents { get; }
+        public List<ArrivalRay>? Rays { get; }
+        public double DirectionalPower { get; }                    // P_0 [-]
+    }
+}
+```
+
+`GeometricalPropagationModel` (`DiGi.Communication.Classes`) is the orchestrating object: it holds the relations between antennas, multipath/scattering profiles, and scattering objects, and exposes `Assign`/`Update`/`Get*` methods used to build the model before running the computation described in Section 5.
 
 ## 5. Computational Scheme (Algorithm Flow)
 

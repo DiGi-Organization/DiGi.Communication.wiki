@@ -1,3 +1,5 @@
+# DiGi.Communication Wiki
+
 Shared networking and IPC communication protocols. It facilitates real-time data exchange between plugins, services, and GPU-accelerated computing nodes running ComputeSharp.
 
 * **Target Frameworks:** `net10.0`, `netstandard2.0`
@@ -6,6 +8,10 @@ Shared networking and IPC communication protocols. It facilitates real-time data
 *   [DiGi.ComputeSharp](https://github.com/ZiolkowskiJakub/DiGi.ComputeSharp/wiki)
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
+
+### 📄 Pages
+*   [Benchmark](Benchmark) — CPU vs. GPU performance and correctness benchmarks
+*   [Multi-Ellipsoidal-Model](Multi-Ellipsoidal-Model) — Overview of the propagation model
 
 ---
 
@@ -16,4 +22,3 @@ Shared networking and IPC communication protocols. It facilitates real-time data
 * **Simulation:** [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki) | [DiGi.Solar](https://github.com/ZiolkowskiJakub/DiGi.Solar/wiki) | [DiGi.Tas](https://github.com/ZiolkowskiJakub/DiGi.Tas/wiki)
 
 *Part of the DiGi software suite for BIM and CAD integrations.*
-

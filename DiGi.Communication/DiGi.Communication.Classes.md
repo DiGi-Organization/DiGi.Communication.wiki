@@ -596,6 +596,164 @@ Implements [Location](https://learn.microsoft.com/en-us/dotnet/api/digi.communic
 #### Property Value
 [DiGi\.Geometry\.Spatial\.Classes\.Point3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.point3d 'DiGi\.Geometry\.Spatial\.Classes\.Point3D')
 
+<a name='DiGi.Communication.Classes.ArrivalRay'></a>
+
+## ArrivalRay Class
+
+Ray arriving at the receiving antenna: an arrival direction \(theta, phi\) with its assigned corrected power p\_nkl\.
+
+```csharp
+public class ArrivalRay : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → ArrivalRay
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject')
+### Constructors
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(DiGi.Communication.Classes.ArrivalRay)'></a>
+
+## ArrivalRay\(ArrivalRay\) Constructor
+
+Initializes a new instance of the [ArrivalRay](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ArrivalRay 'DiGi\.Communication\.Classes\.ArrivalRay') class by copying another ray\.
+
+```csharp
+public ArrivalRay(DiGi.Communication.Classes.ArrivalRay? arrivalRay);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(DiGi.Communication.Classes.ArrivalRay).arrivalRay'></a>
+
+`arrivalRay` [ArrivalRay](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ArrivalRay 'DiGi\.Communication\.Classes\.ArrivalRay')
+
+The source ray to copy from\.
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(double,double,double)'></a>
+
+## ArrivalRay\(double, double, double\) Constructor
+
+Initializes a new instance of the [ArrivalRay](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ArrivalRay 'DiGi\.Communication\.Classes\.ArrivalRay') class\.
+
+```csharp
+public ArrivalRay(double theta, double phi, double power);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(double,double,double).theta'></a>
+
+`theta` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Polar angle theta\_kl \[rad\] of the arrival direction, measured from the OZ axis at the receiver\.
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(double,double,double).phi'></a>
+
+`phi` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Azimuth angle phi\_kl \[rad\] of the arrival direction, measured in the XOY plane from the OX axis at the receiver\.
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(double,double,double).power'></a>
+
+`power` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Corrected normalized power p\_nkl assigned to the ray \[\-\]\.
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(System.Text.Json.Nodes.JsonObject)'></a>
+
+## ArrivalRay\(JsonObject\) Constructor
+
+Initializes a new instance of the [ArrivalRay](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ArrivalRay 'DiGi\.Communication\.Classes\.ArrivalRay') class from a JsonObject\.
+
+```csharp
+public ArrivalRay(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.ArrivalRay.ArrivalRay(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing serializable data\.
+### Fields
+
+<a name='DiGi.Communication.Classes.ArrivalRay.phi'></a>
+
+## ArrivalRay\.phi Field
+
+Azimuth angle phi\_kl \[rad\] of the arrival direction, measured in the XOY plane from the OX axis at the receiver\.
+
+```csharp
+private readonly double phi;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.ArrivalRay.power'></a>
+
+## ArrivalRay\.power Field
+
+Corrected normalized power p\_nkl assigned to the ray \[\-\]\.
+
+```csharp
+private readonly double power;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.ArrivalRay.theta'></a>
+
+## ArrivalRay\.theta Field
+
+Polar angle theta\_kl \[rad\] of the arrival direction, measured from the OZ axis at the receiver\.
+
+```csharp
+private readonly double theta;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+### Properties
+
+<a name='DiGi.Communication.Classes.ArrivalRay.Phi'></a>
+
+## ArrivalRay\.Phi Property
+
+Azimuth angle phi\_kl \[rad\] of the arrival direction, measured in the XOY plane from the OX axis at the receiver\.
+
+```csharp
+public double Phi { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.ArrivalRay.Power'></a>
+
+## ArrivalRay\.Power Property
+
+Corrected normalized power p\_nkl assigned to the ray \[\-\]\.
+
+```csharp
+public double Power { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.ArrivalRay.Theta'></a>
+
+## ArrivalRay\.Theta Property
+
+Polar angle theta\_kl \[rad\] of the arrival direction, measured from the OZ axis at the receiver\.
+
+```csharp
+public double Theta { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
 <a name='DiGi.Communication.Classes.CommunicationRelationCluster'></a>
 
 ## CommunicationRelationCluster Class
@@ -901,6 +1059,420 @@ Implements [GetSimpleMultipathPowerDelay\(bool\)](https://learn.microsoft.com/en
 #### Returns
 [DiGi\.Communication\.Interfaces\.ISimpleMultipathPowerDelayProfile](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.isimplemultipathpowerdelayprofile 'DiGi\.Communication\.Interfaces\.ISimpleMultipathPowerDelayProfile')  
 The cloned [DiGi\.Communication\.Interfaces\.ISimpleMultipathPowerDelayProfile](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.isimplemultipathpowerdelayprofile 'DiGi\.Communication\.Interfaces\.ISimpleMultipathPowerDelayProfile') corresponding to the requested visibility, or `null` if it does not exist\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent'></a>
+
+## EllipsoidComponent Class
+
+Power component P\_n of a single propagation ellipsoid related to the delay tau\_n of the Power Delay Profile\.
+
+```csharp
+public class EllipsoidComponent : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → EllipsoidComponent
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject')
+### Constructors
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(DiGi.Communication.Classes.EllipsoidComponent)'></a>
+
+## EllipsoidComponent\(EllipsoidComponent\) Constructor
+
+Initializes a new instance of the [EllipsoidComponent](DiGi.Communication.Classes.md#DiGi.Communication.Classes.EllipsoidComponent 'DiGi\.Communication\.Classes\.EllipsoidComponent') class by copying another ellipsoid component\.
+
+```csharp
+public EllipsoidComponent(DiGi.Communication.Classes.EllipsoidComponent? ellipsoidComponent);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(DiGi.Communication.Classes.EllipsoidComponent).ellipsoidComponent'></a>
+
+`ellipsoidComponent` [EllipsoidComponent](DiGi.Communication.Classes.md#DiGi.Communication.Classes.EllipsoidComponent 'DiGi\.Communication\.Classes\.EllipsoidComponent')
+
+The source ellipsoid component to copy from\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double)'></a>
+
+## EllipsoidComponent\(double, double, double, double, double, double, IEnumerable\<RayContribution\>, double, Complex, double, double\) Constructor
+
+Initializes a new instance of the [EllipsoidComponent](DiGi.Communication.Classes.md#DiGi.Communication.Classes.EllipsoidComponent 'DiGi\.Communication\.Classes\.EllipsoidComponent') class\.
+
+```csharp
+public EllipsoidComponent(double delay, double fractionalPower, double mappingErrorCorrectionCoefficient, double measuredFractionalPower, double power, double powerEquivalenceCoefficient, System.Collections.Generic.IEnumerable<DiGi.Communication.Classes.RayContribution>? rayContributions, double referencePower, System.Numerics.Complex reflectionCoefficientSum, double semiMajorAxis, double semiMinorAxis);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).delay'></a>
+
+`delay` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Delay tau\_n \[s\] related to the ellipsoid\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).fractionalPower'></a>
+
+`fractionalPower` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Normalized power p\_n = P\_n / P resulting from the model \[\-\]\. Calculated in Stage II\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).mappingErrorCorrectionCoefficient'></a>
+
+`mappingErrorCorrectionCoefficient` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Correction coefficient w\_0n = p'\_n / p\_n for ray scattering object mapping errors \[\-\]\. Calculated in Stage II\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).measuredFractionalPower'></a>
+
+`measuredFractionalPower` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Normalized \(fractional\) power p'\_n retrieved directly from the measured Power Delay Profile \[\-\]\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).power'></a>
+
+`power` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Component power P\_n = \|Gamma\_n\|^2 \[\-\]\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).powerEquivalenceCoefficient'></a>
+
+`powerEquivalenceCoefficient` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Power equivalence coefficient w\_Pn = P\_n / P'\_n \[\-\]\. Calculated in Stage II\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).rayContributions'></a>
+
+`rayContributions` [System\.Collections\.Generic\.IEnumerable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')[RayContribution](DiGi.Communication.Classes.md#DiGi.Communication.Classes.RayContribution 'DiGi\.Communication\.Classes\.RayContribution')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')
+
+Contributions of the mesh cells assigned to the ellipsoid\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).referencePower'></a>
+
+`referencePower` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Reference power P'\_n: sum of squared moduli of the weighted reflection coefficients \[\-\]\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).reflectionCoefficientSum'></a>
+
+`reflectionCoefficientSum` [System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+
+Sum Gamma\_n of the weighted complex reflection coefficients of the whole ellipsoid \[\-\]\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).semiMajorAxis'></a>
+
+`semiMajorAxis` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Semi\-major axis a\_n of the ellipsoid \[m\]\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(double,double,double,double,double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.RayContribution_,double,System.Numerics.Complex,double,double).semiMinorAxis'></a>
+
+`semiMinorAxis` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Semi\-minor axes b\_n = c\_n of the ellipsoid \[m\]\.
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(System.Text.Json.Nodes.JsonObject)'></a>
+
+## EllipsoidComponent\(JsonObject\) Constructor
+
+Initializes a new instance of the [EllipsoidComponent](DiGi.Communication.Classes.md#DiGi.Communication.Classes.EllipsoidComponent 'DiGi\.Communication\.Classes\.EllipsoidComponent') class from a JsonObject\.
+
+```csharp
+public EllipsoidComponent(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.EllipsoidComponent(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing serializable data\.
+### Fields
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.delay'></a>
+
+## EllipsoidComponent\.delay Field
+
+Delay tau\_n \[s\] related to the ellipsoid\.
+
+```csharp
+private readonly double delay;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.fractionalPower'></a>
+
+## EllipsoidComponent\.fractionalPower Field
+
+Normalized power p\_n = P\_n / P resulting from the model \[\-\]\. Calculated in Stage II\.
+
+```csharp
+private readonly double fractionalPower;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.mappingErrorCorrectionCoefficient'></a>
+
+## EllipsoidComponent\.mappingErrorCorrectionCoefficient Field
+
+Correction coefficient w\_0n = p'\_n / p\_n for ray scattering object mapping errors \[\-\]\. Calculated in Stage II\.
+
+```csharp
+private readonly double mappingErrorCorrectionCoefficient;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.measuredFractionalPower'></a>
+
+## EllipsoidComponent\.measuredFractionalPower Field
+
+Normalized \(fractional\) power p'\_n retrieved directly from the measured Power Delay Profile \[\-\]\.
+
+```csharp
+private readonly double measuredFractionalPower;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.power'></a>
+
+## EllipsoidComponent\.power Field
+
+Component power P\_n = \|Gamma\_n\|^2 \[\-\]\.
+
+```csharp
+private readonly double power;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.powerEquivalenceCoefficient'></a>
+
+## EllipsoidComponent\.powerEquivalenceCoefficient Field
+
+Power equivalence coefficient w\_Pn = P\_n / P'\_n \[\-\]\. Calculated in Stage II\.
+
+```csharp
+private readonly double powerEquivalenceCoefficient;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.rayContributions'></a>
+
+## EllipsoidComponent\.rayContributions Field
+
+Contributions of the mesh cells assigned to the ellipsoid\.
+
+```csharp
+private readonly List<RayContribution>? rayContributions;
+```
+
+#### Field Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[RayContribution](DiGi.Communication.Classes.md#DiGi.Communication.Classes.RayContribution 'DiGi\.Communication\.Classes\.RayContribution')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.referencePower'></a>
+
+## EllipsoidComponent\.referencePower Field
+
+Reference power P'\_n: sum of squared moduli of the weighted reflection coefficients \[\-\]\.
+
+```csharp
+private readonly double referencePower;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.reflectionCoefficientSum'></a>
+
+## EllipsoidComponent\.reflectionCoefficientSum Field
+
+Sum Gamma\_n of the weighted complex reflection coefficients of the whole ellipsoid \[\-\]\.
+
+```csharp
+private readonly Complex reflectionCoefficientSum;
+```
+
+#### Field Value
+[System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.semiMajorAxis'></a>
+
+## EllipsoidComponent\.semiMajorAxis Field
+
+Semi\-major axis a\_n of the ellipsoid \[m\]\.
+
+```csharp
+private readonly double semiMajorAxis;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.semiMinorAxis'></a>
+
+## EllipsoidComponent\.semiMinorAxis Field
+
+Semi\-minor axes b\_n = c\_n of the ellipsoid \[m\]\.
+
+```csharp
+private readonly double semiMinorAxis;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+### Properties
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.Delay'></a>
+
+## EllipsoidComponent\.Delay Property
+
+Delay tau\_n \[s\] related to the ellipsoid\.
+
+```csharp
+public double Delay { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.FractionalPower'></a>
+
+## EllipsoidComponent\.FractionalPower Property
+
+Normalized power p\_n = P\_n / P resulting from the model \[\-\]\. Calculated in Stage II\.
+
+```csharp
+public double FractionalPower { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.MappingErrorCorrectionCoefficient'></a>
+
+## EllipsoidComponent\.MappingErrorCorrectionCoefficient Property
+
+Correction coefficient w\_0n = p'\_n / p\_n for ray scattering object mapping errors \[\-\]\. Calculated in Stage II\.
+
+```csharp
+public double MappingErrorCorrectionCoefficient { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.MeasuredFractionalPower'></a>
+
+## EllipsoidComponent\.MeasuredFractionalPower Property
+
+Normalized \(fractional\) power p'\_n retrieved directly from the measured Power Delay Profile \[\-\]\.
+
+```csharp
+public double MeasuredFractionalPower { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.Power'></a>
+
+## EllipsoidComponent\.Power Property
+
+Component power P\_n = \|Gamma\_n\|^2 \[\-\]\.
+
+```csharp
+public double Power { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.PowerEquivalenceCoefficient'></a>
+
+## EllipsoidComponent\.PowerEquivalenceCoefficient Property
+
+Power equivalence coefficient w\_Pn = P\_n / P'\_n \[\-\]\. Calculated in Stage II\.
+
+```csharp
+public double PowerEquivalenceCoefficient { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.RayContributions'></a>
+
+## EllipsoidComponent\.RayContributions Property
+
+Contributions of the mesh cells assigned to the ellipsoid\.
+
+```csharp
+public System.Collections.Generic.List<DiGi.Communication.Classes.RayContribution>? RayContributions { get; }
+```
+
+#### Property Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[RayContribution](DiGi.Communication.Classes.md#DiGi.Communication.Classes.RayContribution 'DiGi\.Communication\.Classes\.RayContribution')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.ReferencePower'></a>
+
+## EllipsoidComponent\.ReferencePower Property
+
+Reference power P'\_n: sum of squared moduli of the weighted reflection coefficients \[\-\]\.
+
+```csharp
+public double ReferencePower { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.ReflectionCoefficientSum'></a>
+
+## EllipsoidComponent\.ReflectionCoefficientSum Property
+
+Sum Gamma\_n of the weighted complex reflection coefficients of the whole ellipsoid \[\-\]\.
+
+```csharp
+public System.Numerics.Complex ReflectionCoefficientSum { get; }
+```
+
+#### Property Value
+[System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.SemiMajorAxis'></a>
+
+## EllipsoidComponent\.SemiMajorAxis Property
+
+Semi\-major axis a\_n of the ellipsoid \[m\]\.
+
+```csharp
+public double SemiMajorAxis { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.EllipsoidComponent.SemiMinorAxis'></a>
+
+## EllipsoidComponent\.SemiMinorAxis Property
+
+Semi\-minor axes b\_n = c\_n of the ellipsoid \[m\]\.
+
+```csharp
+public double SemiMinorAxis { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
 
 <a name='DiGi.Communication.Classes.GeometricalPropagationModel'></a>
 
@@ -1454,6 +2026,290 @@ The scattering profile to be used for the update\. Can be null\.
 [System\.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System\.Boolean')  
 `true` if the update was successful; otherwise, `false`\.
 
+<a name='DiGi.Communication.Classes.MaterialProperties'></a>
+
+## MaterialProperties Class
+
+Electrical material properties of a scattering object\.
+
+```csharp
+public class MaterialProperties : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → MaterialProperties
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject')
+### Constructors
+
+<a name='DiGi.Communication.Classes.MaterialProperties.MaterialProperties(DiGi.Communication.Classes.MaterialProperties)'></a>
+
+## MaterialProperties\(MaterialProperties\) Constructor
+
+Initializes a new instance of the [MaterialProperties](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MaterialProperties 'DiGi\.Communication\.Classes\.MaterialProperties') class by copying another material properties instance\.
+
+```csharp
+public MaterialProperties(DiGi.Communication.Classes.MaterialProperties? materialProperties);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.MaterialProperties.MaterialProperties(DiGi.Communication.Classes.MaterialProperties).materialProperties'></a>
+
+`materialProperties` [MaterialProperties](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MaterialProperties 'DiGi\.Communication\.Classes\.MaterialProperties')
+
+The source material properties to copy from\.
+
+<a name='DiGi.Communication.Classes.MaterialProperties.MaterialProperties(double,double)'></a>
+
+## MaterialProperties\(double, double\) Constructor
+
+Initializes a new instance of the [MaterialProperties](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MaterialProperties 'DiGi\.Communication\.Classes\.MaterialProperties') class\.
+
+```csharp
+public MaterialProperties(double relativePermittivity, double conductivity);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.MaterialProperties.MaterialProperties(double,double).relativePermittivity'></a>
+
+`relativePermittivity` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Relative electrical permittivity of the object \[\-\]\.
+
+<a name='DiGi.Communication.Classes.MaterialProperties.MaterialProperties(double,double).conductivity'></a>
+
+`conductivity` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Electrical conductivity of the object \[S/m\]\.
+
+<a name='DiGi.Communication.Classes.MaterialProperties.MaterialProperties(System.Text.Json.Nodes.JsonObject)'></a>
+
+## MaterialProperties\(JsonObject\) Constructor
+
+Initializes a new instance of the [MaterialProperties](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MaterialProperties 'DiGi\.Communication\.Classes\.MaterialProperties') class from a JsonObject\.
+
+```csharp
+public MaterialProperties(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.MaterialProperties.MaterialProperties(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing serializable data\.
+### Fields
+
+<a name='DiGi.Communication.Classes.MaterialProperties.conductivity'></a>
+
+## MaterialProperties\.conductivity Field
+
+Electrical conductivity sigma\_k of the object \[S/m\]\.
+
+```csharp
+private readonly double conductivity;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.MaterialProperties.relativePermittivity'></a>
+
+## MaterialProperties\.relativePermittivity Field
+
+Relative electrical permittivity epsilon\_wk of the object \[\-\]\.
+
+```csharp
+private readonly double relativePermittivity;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+### Properties
+
+<a name='DiGi.Communication.Classes.MaterialProperties.Conductivity'></a>
+
+## MaterialProperties\.Conductivity Property
+
+Electrical conductivity sigma\_k of the object \[S/m\]\.
+
+```csharp
+public double Conductivity { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.MaterialProperties.RelativePermittivity'></a>
+
+## MaterialProperties\.RelativePermittivity Property
+
+Relative electrical permittivity epsilon\_wk of the object \[\-\]\.
+
+```csharp
+public double RelativePermittivity { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.MeshCell'></a>
+
+## MeshCell Class
+
+Triangular spatial cell of the scattering object mesh\. Coordinates are expressed in the model coordinate system: the transmitter is placed at the origin, the transmitter\-receiver direction determines the OX axis and the earth surface forms the XOY plane\.
+
+```csharp
+public class MeshCell : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → MeshCell
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject')
+### Constructors
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(DiGi.Communication.Classes.MeshCell)'></a>
+
+## MeshCell\(MeshCell\) Constructor
+
+Initializes a new instance of the [MeshCell](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MeshCell 'DiGi\.Communication\.Classes\.MeshCell') class by copying another mesh cell\.
+
+```csharp
+public MeshCell(DiGi.Communication.Classes.MeshCell? meshCell);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(DiGi.Communication.Classes.MeshCell).meshCell'></a>
+
+`meshCell` [MeshCell](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MeshCell 'DiGi\.Communication\.Classes\.MeshCell')
+
+The source mesh cell to copy from\.
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(DiGi.Geometry.Spatial.Classes.Point3D,DiGi.Geometry.Spatial.Classes.Vector3D,DiGi.Communication.Classes.MaterialProperties)'></a>
+
+## MeshCell\(Point3D, Vector3D, MaterialProperties\) Constructor
+
+Initializes a new instance of the [MeshCell](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MeshCell 'DiGi\.Communication\.Classes\.MeshCell') class\.
+
+```csharp
+public MeshCell(DiGi.Geometry.Spatial.Classes.Point3D? center, DiGi.Geometry.Spatial.Classes.Vector3D? normal, DiGi.Communication.Classes.MaterialProperties? materialProperties);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(DiGi.Geometry.Spatial.Classes.Point3D,DiGi.Geometry.Spatial.Classes.Vector3D,DiGi.Communication.Classes.MaterialProperties).center'></a>
+
+`center` [DiGi\.Geometry\.Spatial\.Classes\.Point3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.point3d 'DiGi\.Geometry\.Spatial\.Classes\.Point3D')
+
+Center of gravity of the triangular cell \[m\]\.
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(DiGi.Geometry.Spatial.Classes.Point3D,DiGi.Geometry.Spatial.Classes.Vector3D,DiGi.Communication.Classes.MaterialProperties).normal'></a>
+
+`normal` [DiGi\.Geometry\.Spatial\.Classes\.Vector3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.vector3d 'DiGi\.Geometry\.Spatial\.Classes\.Vector3D')
+
+Normal vector of the cell plane\.
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(DiGi.Geometry.Spatial.Classes.Point3D,DiGi.Geometry.Spatial.Classes.Vector3D,DiGi.Communication.Classes.MaterialProperties).materialProperties'></a>
+
+`materialProperties` [MaterialProperties](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MaterialProperties 'DiGi\.Communication\.Classes\.MaterialProperties')
+
+Electrical material properties of the cell\.
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(System.Text.Json.Nodes.JsonObject)'></a>
+
+## MeshCell\(JsonObject\) Constructor
+
+Initializes a new instance of the [MeshCell](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MeshCell 'DiGi\.Communication\.Classes\.MeshCell') class from a JsonObject\.
+
+```csharp
+public MeshCell(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.MeshCell.MeshCell(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing serializable data\.
+### Fields
+
+<a name='DiGi.Communication.Classes.MeshCell.center'></a>
+
+## MeshCell\.center Field
+
+Center of gravity of the triangular cell \[m\]\.
+
+```csharp
+private readonly Point3D? center;
+```
+
+#### Field Value
+[DiGi\.Geometry\.Spatial\.Classes\.Point3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.point3d 'DiGi\.Geometry\.Spatial\.Classes\.Point3D')
+
+<a name='DiGi.Communication.Classes.MeshCell.materialProperties'></a>
+
+## MeshCell\.materialProperties Field
+
+Electrical material properties of the cell\.
+
+```csharp
+private readonly MaterialProperties? materialProperties;
+```
+
+#### Field Value
+[MaterialProperties](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MaterialProperties 'DiGi\.Communication\.Classes\.MaterialProperties')
+
+<a name='DiGi.Communication.Classes.MeshCell.normal'></a>
+
+## MeshCell\.normal Field
+
+Normal vector of the cell plane\.
+
+```csharp
+private readonly Vector3D? normal;
+```
+
+#### Field Value
+[DiGi\.Geometry\.Spatial\.Classes\.Vector3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.vector3d 'DiGi\.Geometry\.Spatial\.Classes\.Vector3D')
+### Properties
+
+<a name='DiGi.Communication.Classes.MeshCell.Center'></a>
+
+## MeshCell\.Center Property
+
+Center of gravity of the triangular cell \[m\]\.
+
+```csharp
+public DiGi.Geometry.Spatial.Classes.Point3D? Center { get; }
+```
+
+#### Property Value
+[DiGi\.Geometry\.Spatial\.Classes\.Point3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.point3d 'DiGi\.Geometry\.Spatial\.Classes\.Point3D')
+
+<a name='DiGi.Communication.Classes.MeshCell.MaterialProperties'></a>
+
+## MeshCell\.MaterialProperties Property
+
+Electrical material properties of the cell\.
+
+```csharp
+public DiGi.Communication.Classes.MaterialProperties? MaterialProperties { get; }
+```
+
+#### Property Value
+[MaterialProperties](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MaterialProperties 'DiGi\.Communication\.Classes\.MaterialProperties')
+
+<a name='DiGi.Communication.Classes.MeshCell.Normal'></a>
+
+## MeshCell\.Normal Property
+
+Normal vector of the cell plane\.
+
+```csharp
+public DiGi.Geometry.Spatial.Classes.Vector3D? Normal { get; }
+```
+
+#### Property Value
+[DiGi\.Geometry\.Spatial\.Classes\.Vector3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.vector3d 'DiGi\.Geometry\.Spatial\.Classes\.Vector3D')
+
 <a name='DiGi.Communication.Classes.MultipathPowerDelayProfileAntennasRelation'></a>
 
 ## MultipathPowerDelayProfileAntennasRelation Class
@@ -1531,6 +2387,546 @@ public MultipathPowerDelayProfileAntennasRelation(System.Text.Json.Nodes.JsonObj
 `jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
 
 The JSON object containing the data to initialize the relation\.
+
+<a name='DiGi.Communication.Classes.PropagationModel'></a>
+
+## PropagationModel Class
+
+Input data of the multi\-ellipsoidal propagation model\. The model coordinate system places the transmitter \(Tx\) at the origin, the receiver \(Rx\) at \(Distance, 0, 0\) — the Tx\-Rx direction determines the OX axis — and the earth surface forms the XOY plane\.
+
+```csharp
+public class PropagationModel : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → PropagationModel
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject')
+### Constructors
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(DiGi.Communication.Classes.PropagationModel)'></a>
+
+## PropagationModel\(PropagationModel\) Constructor
+
+Initializes a new instance of the [PropagationModel](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationModel 'DiGi\.Communication\.Classes\.PropagationModel') class by copying another propagation model\.
+
+```csharp
+public PropagationModel(DiGi.Communication.Classes.PropagationModel? propagationModel);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(DiGi.Communication.Classes.PropagationModel).propagationModel'></a>
+
+`propagationModel` [PropagationModel](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationModel 'DiGi\.Communication\.Classes\.PropagationModel')
+
+The source propagation model to copy from\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic)'></a>
+
+## PropagationModel\(double, double, IEnumerable\<MeshCell\>, Polarization, SimpleMultipathPowerDelayProfile, AntennaCharacteristic, AntennaCharacteristic, AntennaCharacteristic, AntennaCharacteristic\) Constructor
+
+Initializes a new instance of the [PropagationModel](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationModel 'DiGi\.Communication\.Classes\.PropagationModel') class\.
+
+```csharp
+public PropagationModel(double distance, double frequency, System.Collections.Generic.IEnumerable<DiGi.Communication.Classes.MeshCell>? meshCells, DiGi.Communication.Enums.Polarization polarization, DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile? simpleMultipathPowerDelayProfile, DiGi.Communication.AntennaCharacteristic? receivingDirectionalCharacteristic, DiGi.Communication.AntennaCharacteristic? receivingOmnidirectionalCharacteristic, DiGi.Communication.AntennaCharacteristic? transmittingDirectionalCharacteristic, DiGi.Communication.AntennaCharacteristic? transmittingOmnidirectionalCharacteristic);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).distance'></a>
+
+`distance` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Distance d between the transmitter and receiver \[m\]\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).frequency'></a>
+
+`frequency` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Frequency f of the propagating electromagnetic wave \[MHz\]\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).meshCells'></a>
+
+`meshCells` [System\.Collections\.Generic\.IEnumerable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')[MeshCell](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MeshCell 'DiGi\.Communication\.Classes\.MeshCell')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')
+
+Triangular spatial cells representing the scattering objects\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).polarization'></a>
+
+`polarization` [Polarization](DiGi.Communication.Enums.md#DiGi.Communication.Enums.Polarization 'DiGi\.Communication\.Enums\.Polarization')
+
+Polarization type of the propagating electromagnetic wave\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).simpleMultipathPowerDelayProfile'></a>
+
+`simpleMultipathPowerDelayProfile` [SimpleMultipathPowerDelayProfile](DiGi.Communication.Classes.md#DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile 'DiGi\.Communication\.Classes\.SimpleMultipathPowerDelayProfile')
+
+Normalized Power Delay Profile \(PDP\): delays tau\_n mapped to the normalized \(fractional\) powers p'\_n\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).receivingDirectionalCharacteristic'></a>
+
+`receivingDirectionalCharacteristic` [AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+Normalized reception characteristic g\(theta, phi\) of the directional receiving antenna\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).receivingOmnidirectionalCharacteristic'></a>
+
+`receivingOmnidirectionalCharacteristic` [AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+Normalized reception characteristic g\_0\(theta, phi\) of the omnidirectional receiving antenna\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).transmittingDirectionalCharacteristic'></a>
+
+`transmittingDirectionalCharacteristic` [AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+Normalized radiation characteristic g\_T\(theta, phi\) of the directional transmitting antenna\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(double,double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.MeshCell_,DiGi.Communication.Enums.Polarization,DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic,DiGi.Communication.AntennaCharacteristic).transmittingOmnidirectionalCharacteristic'></a>
+
+`transmittingOmnidirectionalCharacteristic` [AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+Normalized radiation characteristic g\_T0\(theta, phi\) of the omnidirectional transmitting antenna\.
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(System.Text.Json.Nodes.JsonObject)'></a>
+
+## PropagationModel\(JsonObject\) Constructor
+
+Initializes a new instance of the [PropagationModel](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationModel 'DiGi\.Communication\.Classes\.PropagationModel') class from a JsonObject\.
+
+```csharp
+public PropagationModel(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.PropagationModel.PropagationModel(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing serializable data\.
+### Fields
+
+<a name='DiGi.Communication.Classes.PropagationModel.distance'></a>
+
+## PropagationModel\.distance Field
+
+Distance d between the transmitter and receiver \[m\]\.
+
+```csharp
+private readonly double distance;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.PropagationModel.frequency'></a>
+
+## PropagationModel\.frequency Field
+
+Frequency f of the propagating electromagnetic wave \[MHz\]\.
+
+```csharp
+private readonly double frequency;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.PropagationModel.meshCells'></a>
+
+## PropagationModel\.meshCells Field
+
+Triangular spatial cells representing the scattering objects\.
+
+```csharp
+private readonly List<MeshCell>? meshCells;
+```
+
+#### Field Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[MeshCell](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MeshCell 'DiGi\.Communication\.Classes\.MeshCell')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.PropagationModel.polarization'></a>
+
+## PropagationModel\.polarization Field
+
+Polarization type of the propagating electromagnetic wave\.
+
+```csharp
+private readonly Polarization polarization;
+```
+
+#### Field Value
+[Polarization](DiGi.Communication.Enums.md#DiGi.Communication.Enums.Polarization 'DiGi\.Communication\.Enums\.Polarization')
+
+<a name='DiGi.Communication.Classes.PropagationModel.receivingDirectionalCharacteristic'></a>
+
+## PropagationModel\.receivingDirectionalCharacteristic Field
+
+Normalized reception characteristic g\(theta, phi\) of the directional receiving antenna\. Not serializable: excluded from JSON persistence and cloning restores a [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/keywords/null') reference\.
+
+```csharp
+private readonly AntennaCharacteristic? receivingDirectionalCharacteristic;
+```
+
+#### Field Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+<a name='DiGi.Communication.Classes.PropagationModel.receivingOmnidirectionalCharacteristic'></a>
+
+## PropagationModel\.receivingOmnidirectionalCharacteristic Field
+
+Normalized reception characteristic g\_0\(theta, phi\) of the omnidirectional receiving antenna\. Not serializable: excluded from JSON persistence and cloning restores a [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/keywords/null') reference\.
+
+```csharp
+private readonly AntennaCharacteristic? receivingOmnidirectionalCharacteristic;
+```
+
+#### Field Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+<a name='DiGi.Communication.Classes.PropagationModel.simpleMultipathPowerDelayProfile'></a>
+
+## PropagationModel\.simpleMultipathPowerDelayProfile Field
+
+Normalized Power Delay Profile \(PDP\): delays tau\_n mapped to the normalized \(fractional\) powers p'\_n\. The fractional powers are expected to sum to 1\.
+
+```csharp
+private readonly SimpleMultipathPowerDelayProfile? simpleMultipathPowerDelayProfile;
+```
+
+#### Field Value
+[SimpleMultipathPowerDelayProfile](DiGi.Communication.Classes.md#DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile 'DiGi\.Communication\.Classes\.SimpleMultipathPowerDelayProfile')
+
+<a name='DiGi.Communication.Classes.PropagationModel.transmittingDirectionalCharacteristic'></a>
+
+## PropagationModel\.transmittingDirectionalCharacteristic Field
+
+Normalized radiation characteristic g\_T\(theta, phi\) of the directional transmitting antenna\. Reserved for the transmitting\-side comparison; not used by the receiving\-side comparative analysis\. Not serializable: excluded from JSON persistence and cloning restores a [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/keywords/null') reference\.
+
+```csharp
+private readonly AntennaCharacteristic? transmittingDirectionalCharacteristic;
+```
+
+#### Field Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+<a name='DiGi.Communication.Classes.PropagationModel.transmittingOmnidirectionalCharacteristic'></a>
+
+## PropagationModel\.transmittingOmnidirectionalCharacteristic Field
+
+Normalized radiation characteristic g\_T0\(theta, phi\) of the omnidirectional transmitting antenna\. Not serializable: excluded from JSON persistence and cloning restores a [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs\.microsoft\.com/en\-us/dotnet/csharp/language\-reference/keywords/null') reference\.
+
+```csharp
+private readonly AntennaCharacteristic? transmittingOmnidirectionalCharacteristic;
+```
+
+#### Field Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+### Properties
+
+<a name='DiGi.Communication.Classes.PropagationModel.Distance'></a>
+
+## PropagationModel\.Distance Property
+
+Distance d between the transmitter and receiver \[m\]\.
+
+```csharp
+public double Distance { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.PropagationModel.Frequency'></a>
+
+## PropagationModel\.Frequency Property
+
+Frequency f of the propagating electromagnetic wave \[MHz\]\.
+
+```csharp
+public double Frequency { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.PropagationModel.MeshCells'></a>
+
+## PropagationModel\.MeshCells Property
+
+Triangular spatial cells representing the scattering objects\.
+
+```csharp
+public System.Collections.Generic.List<DiGi.Communication.Classes.MeshCell>? MeshCells { get; }
+```
+
+#### Property Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[MeshCell](DiGi.Communication.Classes.md#DiGi.Communication.Classes.MeshCell 'DiGi\.Communication\.Classes\.MeshCell')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.PropagationModel.Polarization'></a>
+
+## PropagationModel\.Polarization Property
+
+Polarization type of the propagating electromagnetic wave\.
+
+```csharp
+public DiGi.Communication.Enums.Polarization Polarization { get; }
+```
+
+#### Property Value
+[Polarization](DiGi.Communication.Enums.md#DiGi.Communication.Enums.Polarization 'DiGi\.Communication\.Enums\.Polarization')
+
+<a name='DiGi.Communication.Classes.PropagationModel.ReceivingDirectionalCharacteristic'></a>
+
+## PropagationModel\.ReceivingDirectionalCharacteristic Property
+
+Normalized reception characteristic g\(theta, phi\) of the directional receiving antenna\.
+
+```csharp
+public DiGi.Communication.AntennaCharacteristic? ReceivingDirectionalCharacteristic { get; }
+```
+
+#### Property Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+<a name='DiGi.Communication.Classes.PropagationModel.ReceivingOmnidirectionalCharacteristic'></a>
+
+## PropagationModel\.ReceivingOmnidirectionalCharacteristic Property
+
+Normalized reception characteristic g\_0\(theta, phi\) of the omnidirectional receiving antenna\.
+
+```csharp
+public DiGi.Communication.AntennaCharacteristic? ReceivingOmnidirectionalCharacteristic { get; }
+```
+
+#### Property Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+<a name='DiGi.Communication.Classes.PropagationModel.SimpleMultipathPowerDelayProfile'></a>
+
+## PropagationModel\.SimpleMultipathPowerDelayProfile Property
+
+Normalized Power Delay Profile \(PDP\): delays tau\_n mapped to the normalized \(fractional\) powers p'\_n\. The fractional powers are expected to sum to 1\.
+
+```csharp
+public DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile? SimpleMultipathPowerDelayProfile { get; }
+```
+
+#### Property Value
+[SimpleMultipathPowerDelayProfile](DiGi.Communication.Classes.md#DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile 'DiGi\.Communication\.Classes\.SimpleMultipathPowerDelayProfile')
+
+<a name='DiGi.Communication.Classes.PropagationModel.TransmittingDirectionalCharacteristic'></a>
+
+## PropagationModel\.TransmittingDirectionalCharacteristic Property
+
+Normalized radiation characteristic g\_T\(theta, phi\) of the directional transmitting antenna\. Reserved for the transmitting\-side comparison; not used by the receiving\-side comparative analysis\.
+
+```csharp
+public DiGi.Communication.AntennaCharacteristic? TransmittingDirectionalCharacteristic { get; }
+```
+
+#### Property Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+<a name='DiGi.Communication.Classes.PropagationModel.TransmittingOmnidirectionalCharacteristic'></a>
+
+## PropagationModel\.TransmittingOmnidirectionalCharacteristic Property
+
+Normalized radiation characteristic g\_T0\(theta, phi\) of the omnidirectional transmitting antenna\.
+
+```csharp
+public DiGi.Communication.AntennaCharacteristic? TransmittingOmnidirectionalCharacteristic { get; }
+```
+
+#### Property Value
+[AntennaCharacteristic\(double, double\)](DiGi.Communication.md#DiGi.Communication.AntennaCharacteristic(double,double) 'DiGi\.Communication\.AntennaCharacteristic\(double, double\)')
+
+<a name='DiGi.Communication.Classes.PropagationResult'></a>
+
+## PropagationResult Class
+
+Result of the comparative multi\-ellipsoidal propagation analysis\.
+
+```csharp
+public class PropagationResult : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → PropagationResult
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject')
+### Constructors
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(DiGi.Communication.Classes.PropagationResult)'></a>
+
+## PropagationResult\(PropagationResult\) Constructor
+
+Initializes a new instance of the [PropagationResult](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationResult 'DiGi\.Communication\.Classes\.PropagationResult') class by copying another propagation result\.
+
+```csharp
+public PropagationResult(DiGi.Communication.Classes.PropagationResult? propagationResult);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(DiGi.Communication.Classes.PropagationResult).propagationResult'></a>
+
+`propagationResult` [PropagationResult](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationResult 'DiGi\.Communication\.Classes\.PropagationResult')
+
+The source propagation result to copy from\.
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.EllipsoidComponent_,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.ArrivalRay_,double)'></a>
+
+## PropagationResult\(double, IEnumerable\<EllipsoidComponent\>, IEnumerable\<ArrivalRay\>, double\) Constructor
+
+Initializes a new instance of the [PropagationResult](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationResult 'DiGi\.Communication\.Classes\.PropagationResult') class\.
+
+```csharp
+public PropagationResult(double directionalPower, System.Collections.Generic.IEnumerable<DiGi.Communication.Classes.EllipsoidComponent>? ellipsoidComponents, System.Collections.Generic.IEnumerable<DiGi.Communication.Classes.ArrivalRay>? rays, double totalPower);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.EllipsoidComponent_,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.ArrivalRay_,double).directionalPower'></a>
+
+`directionalPower` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Total normalized power P\_0 reaching the receiving antenna after applying the directional reception characteristic \[\-\]\. The final result of the comparative analysis\.
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.EllipsoidComponent_,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.ArrivalRay_,double).ellipsoidComponents'></a>
+
+`ellipsoidComponents` [System\.Collections\.Generic\.IEnumerable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')[EllipsoidComponent](DiGi.Communication.Classes.md#DiGi.Communication.Classes.EllipsoidComponent 'DiGi\.Communication\.Classes\.EllipsoidComponent')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')
+
+Ellipsoid components P\_n determined for the individual delays of the Power Delay Profile\.
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.EllipsoidComponent_,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.ArrivalRay_,double).rays'></a>
+
+`rays` [System\.Collections\.Generic\.IEnumerable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')[ArrivalRay](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ArrivalRay 'DiGi\.Communication\.Classes\.ArrivalRay')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1 'System\.Collections\.Generic\.IEnumerable\`1')
+
+Rays arriving at the receiving antenna: arrival directions \(theta\_kl, phi\_kl\) with their assigned corrected powers p\_nkl\.
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(double,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.EllipsoidComponent_,System.Collections.Generic.IEnumerable_DiGi.Communication.Classes.ArrivalRay_,double).totalPower'></a>
+
+`totalPower` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Total received power P before applying the directional antenna characteristics \[\-\]\.
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(System.Text.Json.Nodes.JsonObject)'></a>
+
+## PropagationResult\(JsonObject\) Constructor
+
+Initializes a new instance of the [PropagationResult](DiGi.Communication.Classes.md#DiGi.Communication.Classes.PropagationResult 'DiGi\.Communication\.Classes\.PropagationResult') class from a JsonObject\.
+
+```csharp
+public PropagationResult(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.PropagationResult.PropagationResult(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing serializable data\.
+### Fields
+
+<a name='DiGi.Communication.Classes.PropagationResult.directionalPower'></a>
+
+## PropagationResult\.directionalPower Field
+
+Total normalized power P\_0 reaching the receiving antenna after applying the directional reception characteristic \[\-\]\. The final result of the comparative analysis\.
+
+```csharp
+private readonly double directionalPower;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.PropagationResult.ellipsoidComponents'></a>
+
+## PropagationResult\.ellipsoidComponents Field
+
+Ellipsoid components P\_n determined for the individual delays of the Power Delay Profile\.
+
+```csharp
+private readonly List<EllipsoidComponent>? ellipsoidComponents;
+```
+
+#### Field Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[EllipsoidComponent](DiGi.Communication.Classes.md#DiGi.Communication.Classes.EllipsoidComponent 'DiGi\.Communication\.Classes\.EllipsoidComponent')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.PropagationResult.rays'></a>
+
+## PropagationResult\.rays Field
+
+Rays arriving at the receiving antenna: arrival directions \(theta\_kl, phi\_kl\) with their assigned corrected powers p\_nkl\. The powers sum to 1 for a normalized Power Delay Profile\.
+
+```csharp
+private readonly List<ArrivalRay>? rays;
+```
+
+#### Field Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[ArrivalRay](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ArrivalRay 'DiGi\.Communication\.Classes\.ArrivalRay')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.PropagationResult.totalPower'></a>
+
+## PropagationResult\.totalPower Field
+
+Total received power P before applying the directional antenna characteristics \[\-\]\.
+
+```csharp
+private readonly double totalPower;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+### Properties
+
+<a name='DiGi.Communication.Classes.PropagationResult.DirectionalPower'></a>
+
+## PropagationResult\.DirectionalPower Property
+
+Total normalized power P\_0 reaching the receiving antenna after applying the directional reception characteristic \[\-\]\. The final result of the comparative analysis\.
+
+```csharp
+public double DirectionalPower { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.PropagationResult.EllipsoidComponents'></a>
+
+## PropagationResult\.EllipsoidComponents Property
+
+Ellipsoid components P\_n determined for the individual delays of the Power Delay Profile\.
+
+```csharp
+public System.Collections.Generic.List<DiGi.Communication.Classes.EllipsoidComponent>? EllipsoidComponents { get; }
+```
+
+#### Property Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[EllipsoidComponent](DiGi.Communication.Classes.md#DiGi.Communication.Classes.EllipsoidComponent 'DiGi\.Communication\.Classes\.EllipsoidComponent')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.PropagationResult.Rays'></a>
+
+## PropagationResult\.Rays Property
+
+Rays arriving at the receiving antenna: arrival directions \(theta\_kl, phi\_kl\) with their assigned corrected powers p\_nkl\. The powers sum to 1 for a normalized Power Delay Profile\.
+
+```csharp
+public System.Collections.Generic.List<DiGi.Communication.Classes.ArrivalRay>? Rays { get; }
+```
+
+#### Property Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[ArrivalRay](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ArrivalRay 'DiGi\.Communication\.Classes\.ArrivalRay')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.PropagationResult.TotalPower'></a>
+
+## PropagationResult\.TotalPower Property
+
+Total received power P before applying the directional antenna characteristics \[\-\]\.
+
+```csharp
+public double TotalPower { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
 
 <a name='DiGi.Communication.Classes.Ray'></a>
 
@@ -1630,6 +3026,356 @@ public DiGi.Geometry.Spatial.Classes.Vector3D? Vector { get; }
 
 #### Property Value
 [DiGi\.Geometry\.Spatial\.Classes\.Vector3D](https://learn.microsoft.com/en-us/dotnet/api/digi.geometry.spatial.classes.vector3d 'DiGi\.Geometry\.Spatial\.Classes\.Vector3D')
+
+<a name='DiGi.Communication.Classes.RayContribution'></a>
+
+## RayContribution Class
+
+Contribution of a single mesh cell \(cell l of subset k\) to an ellipsoid component: ray directions, antenna gains and reflection coefficients\.
+
+```csharp
+public class RayContribution : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → RayContribution
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject')
+### Constructors
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(DiGi.Communication.Classes.RayContribution)'></a>
+
+## RayContribution\(RayContribution\) Constructor
+
+Initializes a new instance of the [RayContribution](DiGi.Communication.Classes.md#DiGi.Communication.Classes.RayContribution 'DiGi\.Communication\.Classes\.RayContribution') class by copying another ray contribution\.
+
+```csharp
+public RayContribution(DiGi.Communication.Classes.RayContribution? rayContribution);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(DiGi.Communication.Classes.RayContribution).rayContribution'></a>
+
+`rayContribution` [RayContribution](DiGi.Communication.Classes.md#DiGi.Communication.Classes.RayContribution 'DiGi\.Communication\.Classes\.RayContribution')
+
+The source ray contribution to copy from\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex)'></a>
+
+## RayContribution\(double, double, double, double, Complex, double, double, double, Complex\) Constructor
+
+Initializes a new instance of the [RayContribution](DiGi.Communication.Classes.md#DiGi.Communication.Classes.RayContribution 'DiGi\.Communication\.Classes\.RayContribution') class\.
+
+```csharp
+public RayContribution(double incidenceAngle, double phiReceiver, double phiTransmitter, double receivingGain, System.Numerics.Complex reflectionCoefficient, double thetaReceiver, double thetaTransmitter, double transmittingGain, System.Numerics.Complex weightedReflectionCoefficient);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).incidenceAngle'></a>
+
+`incidenceAngle` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Angle of incidence gamma\_kl \[rad\] of the ray on the cell plane, measured from the plane \(grazing angle\)\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).phiReceiver'></a>
+
+`phiReceiver` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Azimuth angle phi\_kl \[rad\] of the received ray, with origin at the receiver\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).phiTransmitter'></a>
+
+`phiTransmitter` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Azimuth angle phi\_Tkl \[rad\] of the emitted ray, with origin at the transmitter\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).receivingGain'></a>
+
+`receivingGain` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Normalized reception characteristic value g\_0kl of the omnidirectional receiving antenna for the received ray direction \[\-\]\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).reflectionCoefficient'></a>
+
+`reflectionCoefficient` [System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+
+Complex reflection coefficient Gamma\_kl of the cell \[\-\]\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).thetaReceiver'></a>
+
+`thetaReceiver` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Polar angle theta\_kl \[rad\] of the received ray, with origin at the receiver\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).thetaTransmitter'></a>
+
+`thetaTransmitter` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Polar angle theta\_Tkl \[rad\] of the emitted ray, with origin at the transmitter\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).transmittingGain'></a>
+
+`transmittingGain` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+Normalized radiation characteristic value g\_T0kl of the omnidirectional transmitting antenna for the emitted ray direction \[\-\]\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(double,double,double,double,System.Numerics.Complex,double,double,double,System.Numerics.Complex).weightedReflectionCoefficient'></a>
+
+`weightedReflectionCoefficient` [System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+
+Weighted complex reflection coefficient Gamma'\_kl = g\_T0kl \* g\_0kl \* Gamma\_kl \[\-\]\.
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(System.Text.Json.Nodes.JsonObject)'></a>
+
+## RayContribution\(JsonObject\) Constructor
+
+Initializes a new instance of the [RayContribution](DiGi.Communication.Classes.md#DiGi.Communication.Classes.RayContribution 'DiGi\.Communication\.Classes\.RayContribution') class from a JsonObject\.
+
+```csharp
+public RayContribution(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.RayContribution.RayContribution(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing serializable data\.
+### Fields
+
+<a name='DiGi.Communication.Classes.RayContribution.incidenceAngle'></a>
+
+## RayContribution\.incidenceAngle Field
+
+Angle of incidence gamma\_kl \[rad\] of the ray on the cell plane, measured from the plane \(grazing angle\)\.
+
+```csharp
+private readonly double incidenceAngle;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.phiReceiver'></a>
+
+## RayContribution\.phiReceiver Field
+
+Azimuth angle phi\_kl \[rad\] of the received ray, with origin at the receiver\.
+
+```csharp
+private readonly double phiReceiver;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.phiTransmitter'></a>
+
+## RayContribution\.phiTransmitter Field
+
+Azimuth angle phi\_Tkl \[rad\] of the emitted ray, with origin at the transmitter\.
+
+```csharp
+private readonly double phiTransmitter;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.receivingGain'></a>
+
+## RayContribution\.receivingGain Field
+
+Normalized reception characteristic value g\_0kl of the omnidirectional receiving antenna for the received ray direction \[\-\]\.
+
+```csharp
+private readonly double receivingGain;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.reflectionCoefficient'></a>
+
+## RayContribution\.reflectionCoefficient Field
+
+Complex reflection coefficient Gamma\_kl of the cell \[\-\]\.
+
+```csharp
+private readonly Complex reflectionCoefficient;
+```
+
+#### Field Value
+[System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+
+<a name='DiGi.Communication.Classes.RayContribution.thetaReceiver'></a>
+
+## RayContribution\.thetaReceiver Field
+
+Polar angle theta\_kl \[rad\] of the received ray, with origin at the receiver\.
+
+```csharp
+private readonly double thetaReceiver;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.thetaTransmitter'></a>
+
+## RayContribution\.thetaTransmitter Field
+
+Polar angle theta\_Tkl \[rad\] of the emitted ray, with origin at the transmitter\.
+
+```csharp
+private readonly double thetaTransmitter;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.transmittingGain'></a>
+
+## RayContribution\.transmittingGain Field
+
+Normalized radiation characteristic value g\_T0kl of the omnidirectional transmitting antenna for the emitted ray direction \[\-\]\.
+
+```csharp
+private readonly double transmittingGain;
+```
+
+#### Field Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.weightedReflectionCoefficient'></a>
+
+## RayContribution\.weightedReflectionCoefficient Field
+
+Weighted complex reflection coefficient Gamma'\_kl = g\_T0kl \* g\_0kl \* Gamma\_kl \[\-\]\.
+
+```csharp
+private readonly Complex weightedReflectionCoefficient;
+```
+
+#### Field Value
+[System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+### Properties
+
+<a name='DiGi.Communication.Classes.RayContribution.IncidenceAngle'></a>
+
+## RayContribution\.IncidenceAngle Property
+
+Angle of incidence gamma\_kl \[rad\] of the ray on the cell plane, measured from the plane \(grazing angle\)\.
+
+```csharp
+public double IncidenceAngle { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.PhiReceiver'></a>
+
+## RayContribution\.PhiReceiver Property
+
+Azimuth angle phi\_kl \[rad\] of the received ray, with origin at the receiver\.
+
+```csharp
+public double PhiReceiver { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.PhiTransmitter'></a>
+
+## RayContribution\.PhiTransmitter Property
+
+Azimuth angle phi\_Tkl \[rad\] of the emitted ray, with origin at the transmitter\.
+
+```csharp
+public double PhiTransmitter { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.ReceivingGain'></a>
+
+## RayContribution\.ReceivingGain Property
+
+Normalized reception characteristic value g\_0kl of the omnidirectional receiving antenna for the received ray direction \[\-\]\.
+
+```csharp
+public double ReceivingGain { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.ReflectionCoefficient'></a>
+
+## RayContribution\.ReflectionCoefficient Property
+
+Complex reflection coefficient Gamma\_kl of the cell \[\-\]\.
+
+```csharp
+public System.Numerics.Complex ReflectionCoefficient { get; }
+```
+
+#### Property Value
+[System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
+
+<a name='DiGi.Communication.Classes.RayContribution.ThetaReceiver'></a>
+
+## RayContribution\.ThetaReceiver Property
+
+Polar angle theta\_kl \[rad\] of the received ray, with origin at the receiver\.
+
+```csharp
+public double ThetaReceiver { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.ThetaTransmitter'></a>
+
+## RayContribution\.ThetaTransmitter Property
+
+Polar angle theta\_Tkl \[rad\] of the emitted ray, with origin at the transmitter\.
+
+```csharp
+public double ThetaTransmitter { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.TransmittingGain'></a>
+
+## RayContribution\.TransmittingGain Property
+
+Normalized radiation characteristic value g\_T0kl of the omnidirectional transmitting antenna for the emitted ray direction \[\-\]\.
+
+```csharp
+public double TransmittingGain { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.RayContribution.WeightedReflectionCoefficient'></a>
+
+## RayContribution\.WeightedReflectionCoefficient Property
+
+Weighted complex reflection coefficient Gamma'\_kl = g\_T0kl \* g\_0kl \* Gamma\_kl \[\-\]\.
+
+```csharp
+public System.Numerics.Complex WeightedReflectionCoefficient { get; }
+```
+
+#### Property Value
+[System\.Numerics\.Complex](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.complex 'System\.Numerics\.Complex')
 
 <a name='DiGi.Communication.Classes.Scattering'></a>
 
@@ -2345,6 +4091,207 @@ public ScatteringProfileMultipathPowerDelayProfileRelation(System.Text.Json.Node
 `jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
 
 The JSON object used to initialize the relation\.
+
+<a name='DiGi.Communication.Classes.ScatteringSolver'></a>
+
+## ScatteringSolver Class
+
+Provides functionality to solve scattering calculations within a communication system,
+integrating geometrical propagation models and various scattering profiles on the CPU\.
+
+```csharp
+public class ScatteringSolver : DiGi.Communication.Interfaces.ICommunicationObject, DiGi.Core.Interfaces.IObject, DiGi.Core.Interfaces.ISolver, DiGi.Core.Interfaces.IEvaluator
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → ScatteringSolver
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Core\.Interfaces\.ISolver](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.isolver 'DiGi\.Core\.Interfaces\.ISolver'), [DiGi\.Core\.Interfaces\.IEvaluator](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.ievaluator 'DiGi\.Core\.Interfaces\.IEvaluator')
+### Properties
+
+<a name='DiGi.Communication.Classes.ScatteringSolver.GeometricalPropagationModel'></a>
+
+## ScatteringSolver\.GeometricalPropagationModel Property
+
+Gets or sets the geometrical propagation model used by the scattering solver\.
+
+```csharp
+public DiGi.Communication.Classes.GeometricalPropagationModel? GeometricalPropagationModel { get; set; }
+```
+
+#### Property Value
+[GeometricalPropagationModel](DiGi.Communication.Classes.md#DiGi.Communication.Classes.GeometricalPropagationModel 'DiGi\.Communication\.Classes\.GeometricalPropagationModel')
+
+<a name='DiGi.Communication.Classes.ScatteringSolver.ScatteringProfiles'></a>
+
+## ScatteringSolver\.ScatteringProfiles Property
+
+Gets a cloned list of scattering profiles, filtering out any null entries\.
+
+```csharp
+public System.Collections.Generic.List<DiGi.Communication.Interfaces.IScatteringProfile>? ScatteringProfiles { get; }
+```
+
+#### Property Value
+[System\.Collections\.Generic\.List&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')[DiGi\.Communication\.Interfaces\.IScatteringProfile](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.iscatteringprofile 'DiGi\.Communication\.Interfaces\.IScatteringProfile')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1 'System\.Collections\.Generic\.List\`1')
+
+<a name='DiGi.Communication.Classes.ScatteringSolver.ScatteringSolverOptions'></a>
+
+## ScatteringSolver\.ScatteringSolverOptions Property
+
+Gets or sets the configuration options for the scattering solver\.
+
+```csharp
+public DiGi.Communication.Classes.ScatteringSolverOptions? ScatteringSolverOptions { get; set; }
+```
+
+#### Property Value
+[ScatteringSolverOptions](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ScatteringSolverOptions 'DiGi\.Communication\.Classes\.ScatteringSolverOptions')
+### Methods
+
+<a name='DiGi.Communication.Classes.ScatteringSolver.Solve()'></a>
+
+## ScatteringSolver\.Solve\(\) Method
+
+Executes the solving operation on the CPU\.
+
+```csharp
+public bool Solve();
+```
+
+Implements [Solve\(\)](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.isolver.solve 'DiGi\.Core\.Interfaces\.ISolver\.Solve')
+
+#### Returns
+[System\.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System\.Boolean')  
+`true` if the solver successfully executed; otherwise, `false`\.
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions'></a>
+
+## ScatteringSolverOptions Class
+
+Provides configuration options and parameters for the scattering solver,
+including factors for angle calculation and point density\.
+
+```csharp
+public class ScatteringSolverOptions : DiGi.Core.Classes.SerializableObject, DiGi.Communication.Interfaces.ICommunicationSerializableObject, DiGi.Core.Interfaces.ISerializableObject, DiGi.Core.Interfaces.ICloneableObject<DiGi.Core.Interfaces.ISerializableObject>, DiGi.Core.Interfaces.ICloneableObject, DiGi.Core.Interfaces.IObject, DiGi.Communication.Interfaces.ICommunicationObject, DiGi.Core.Interfaces.IOptions
+```
+
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [DiGi\.Core\.Classes\.Object](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.object 'DiGi\.Core\.Classes\.Object') → [DiGi\.Core\.Classes\.SerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.classes.serializableobject 'DiGi\.Core\.Classes\.SerializableObject') → ScatteringSolverOptions
+
+Implements [DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationserializableobject 'DiGi\.Communication\.Interfaces\.ICommunicationSerializableObject'), [DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject'), [DiGi\.Core\.Interfaces\.ICloneableObject&lt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1')[DiGi\.Core\.Interfaces\.ISerializableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iserializableobject 'DiGi\.Core\.Interfaces\.ISerializableObject')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject-1 'DiGi\.Core\.Interfaces\.ICloneableObject\`1'), [DiGi\.Core\.Interfaces\.ICloneableObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.icloneableobject 'DiGi\.Core\.Interfaces\.ICloneableObject'), [DiGi\.Core\.Interfaces\.IObject](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.iobject 'DiGi\.Core\.Interfaces\.IObject'), [DiGi\.Communication\.Interfaces\.ICommunicationObject](https://learn.microsoft.com/en-us/dotnet/api/digi.communication.interfaces.icommunicationobject 'DiGi\.Communication\.Interfaces\.ICommunicationObject'), [DiGi\.Core\.Interfaces\.IOptions](https://learn.microsoft.com/en-us/dotnet/api/digi.core.interfaces.ioptions 'DiGi\.Core\.Interfaces\.IOptions')
+### Constructors
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions()'></a>
+
+## ScatteringSolverOptions\(\) Constructor
+
+Initializes a new instance of the [ScatteringSolverOptions](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ScatteringSolverOptions 'DiGi\.Communication\.Classes\.ScatteringSolverOptions') class\.
+
+```csharp
+public ScatteringSolverOptions();
+```
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(DiGi.Communication.Classes.ScatteringSolverOptions)'></a>
+
+## ScatteringSolverOptions\(ScatteringSolverOptions\) Constructor
+
+Initializes a new instance of the [ScatteringSolverOptions](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ScatteringSolverOptions 'DiGi\.Communication\.Classes\.ScatteringSolverOptions') class by copying from another instance\.
+
+```csharp
+public ScatteringSolverOptions(DiGi.Communication.Classes.ScatteringSolverOptions? other);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(DiGi.Communication.Classes.ScatteringSolverOptions).other'></a>
+
+`other` [ScatteringSolverOptions](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ScatteringSolverOptions 'DiGi\.Communication\.Classes\.ScatteringSolverOptions')
+
+The source options to copy from\.
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(double,double,double)'></a>
+
+## ScatteringSolverOptions\(double, double, double\) Constructor
+
+Initializes a new instance of the [ScatteringSolverOptions](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ScatteringSolverOptions 'DiGi\.Communication\.Classes\.ScatteringSolverOptions') class\.
+
+```csharp
+public ScatteringSolverOptions(double angleFactor, double pointDensityFactor, double tolerance);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(double,double,double).angleFactor'></a>
+
+`angleFactor` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+The angle factor used by the scattering solver for angular calculations\.
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(double,double,double).pointDensityFactor'></a>
+
+`pointDensityFactor` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+The factor used to determine the point density for the scattering solver\.
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(double,double,double).tolerance'></a>
+
+`tolerance` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+The tolerance value used for distance and geometric comparisons\.
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(System.Text.Json.Nodes.JsonObject)'></a>
+
+## ScatteringSolverOptions\(JsonObject\) Constructor
+
+Initializes a new instance of the [ScatteringSolverOptions](DiGi.Communication.Classes.md#DiGi.Communication.Classes.ScatteringSolverOptions 'DiGi\.Communication\.Classes\.ScatteringSolverOptions') class from JSON\.
+
+```csharp
+public ScatteringSolverOptions(System.Text.Json.Nodes.JsonObject? jsonObject);
+```
+#### Parameters
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.ScatteringSolverOptions(System.Text.Json.Nodes.JsonObject).jsonObject'></a>
+
+`jsonObject` [System\.Text\.Json\.Nodes\.JsonObject](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes.jsonobject 'System\.Text\.Json\.Nodes\.JsonObject')
+
+The JSON object containing the data to deserialize\.
+### Properties
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.AngleFactor'></a>
+
+## ScatteringSolverOptions\.AngleFactor Property
+
+Gets the angle factor used by the scattering solver for angular calculations\.
+
+```csharp
+public double AngleFactor { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.PointDensityFactor'></a>
+
+## ScatteringSolverOptions\.PointDensityFactor Property
+
+Gets the factor used to determine the point density for the scattering solver\.
+
+```csharp
+public double PointDensityFactor { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+<a name='DiGi.Communication.Classes.ScatteringSolverOptions.Tolerance'></a>
+
+## ScatteringSolverOptions\.Tolerance Property
+
+Gets the tolerance value used for distance and geometric comparisons within the scattering solver\.
+
+```csharp
+public double Tolerance { get; }
+```
+
+#### Property Value
+[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
 
 <a name='DiGi.Communication.Classes.SimpleMultipathPowerDelayProfile'></a>
 

@@ -104,11 +104,11 @@ namespace DiGi.Communication.Classes
         public MaterialProperties? MaterialProperties { get; }
     }
 
-    // Single (tau_n, p'_n) point of a normalized Power Delay Profile
-    public class PowerDelayProfilePoint : SerializableObject, ICommunicationSerializableObject
+    // Normalized Power Delay Profile carried by the PropagationModel: delays tau_n mapped to the normalized (fractional) powers p'_n (expected to sum to 1)
+    public class SimpleMultipathPowerDelayProfile : GuidObject, ISimpleMultipathPowerDelayProfile
     {
-        public double Delay { get; }
-        public double FractionalPower { get; }
+        public HashSet<double>? Delays { get; }
+        public double GetPower(double delay);
     }
 
     public class Antenna : GuidObject, IAntenna

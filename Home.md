@@ -1,6 +1,6 @@
 # DiGi.Communication Wiki
 
-Shared networking and IPC communication protocols. It facilitates real-time data exchange between plugins, services, and GPU-accelerated computing nodes running ComputeSharp.
+C# RF/wireless propagation modelling - antennas, geometrical propagation, ray scattering and complex multipath power-delay profiles.
 
 * **Target Frameworks:** `net10.0`, `netstandard2.0`
 
